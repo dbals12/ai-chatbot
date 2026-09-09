@@ -1,13 +1,18 @@
 {
   "name": "ai-chatbot",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "OpenAI API와 Express로 구현한 Instagram DM 스타일 AI 챗봇",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "openai",
+    "chatbot",
+    "express",
+    "vercel"
+  ],
+  "author": "Yumin Lee",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
